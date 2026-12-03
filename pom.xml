@@ -74,6 +74,7 @@
         <module>flyway-sqlserver</module>
         <module>flyway-mysql</module>
         <module>flyway-dameng</module>
+        <module>flyway-highgo</module>
         <module>flyway-firebird</module>
 
 
